@@ -1,0 +1,4 @@
+Frontend Engineer with 2+ years of experience building responsive web applications, dashboards, and data-driven
+interfaces using React, TypeScript, JavaScript, HTML5, and CSS3. Experienced in UI implementation, real-time data
+visualization, production support, and cross-functional collaboration across product and engineering teams. Seeking a
+full-time role in a dynamic and growth-oriented environment.
